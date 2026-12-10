@@ -22,4 +22,4 @@ def main():
 
 if __name__ == "__main__":
     main()
-# gate check: entry length validated above before writing output
+# gate check: entry length is validated above before writing the output file
